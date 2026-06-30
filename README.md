@@ -7,6 +7,18 @@ Predicting whether a student will successfully complete an online course and est
 
 ---
 
+## 🌐 Live Demo
+
+**Web Application**
+
+🔗 [Smart Outcome Predictor WebApp](https://smart-outcome-predictor-webapp.streamlit.app/)
+
+> Experience real-time student outcome prediction through an interactive web interface.
+
+
+
+---
+
 
 # 🌐 Project Overview
 
@@ -43,7 +55,11 @@ Smart_Outcome_Predictor/
 │   └── Smart_Outcome_Predictor_Dataset.csv
 │
 ├── notebooks/
-│   └── Smart_Outcome_Predictor.ipynb
+│   ├── Smart_Outcome_Predictor.ipynb
+│   ├── xgb_classifier.pkl
+│   ├── xgb_regressor.pkl
+│   ├── scaler.pkl
+│   └── imputer.pkl
 │
 ├── plot/
 │   ├── task8_eda_targets.png
@@ -263,6 +279,9 @@ and run all cells sequentially.
 
 # 🔗 Project Resources
 
+
+* 🌐 Live Web App: [Smart Outcome Predictor WebApp](https://smart-outcome-predictor-webapp.streamlit.app/)
+* 💻 Web App Source: [WebApp GitHub Repository](https://github.com/PareeSojitra0803/Smart_Outcome_Predictor_WebApp)
 * 📓 Notebook: [Smart_Outcome_Predictor.ipynb](./notebooks/Smart_Outcome_Predictor.ipynb)
 * 📊 Dataset: [Smart_Outcome_Predictor_Dataset.csv](./data/Smart_Outcome_Predictor_Dataset.csv)
 * 📈 Visualizations: [Graphs](./plot/)
